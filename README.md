@@ -10,16 +10,20 @@ Este repositório apresenta o projeto. O código-fonte é privado.
 
 - **Um caso completo:** extração do dente 36, da entrevista às orientações finais, em 18 etapas.
 - **Quatro módulos de treino:** preparo, anestesia, extração e finalização.
+- **Três níveis:** guiado, avaliação e residência, este sem instruções nem medidores.
 - **Dois controles:** teclado do computador ou celular.
 - **Avaliação em três papéis:** o analisador mede, o criticador contesta e o juiz decide se o procedimento foi válido. São regras fixas, então o mesmo desempenho recebe sempre a mesma nota.
 - **Estudo depois do procedimento:** o relatório mostra o que rever e por quê.
+
+![Primeira etapa do caso: conferir a ficha do paciente fictício](imagens/procedimento.jpg)
 
 ## Como foi feito
 
 | Parte | Tecnologia |
 | --- | --- |
 | Cena 3D | Three.js, com geometria procedural e texturas PBR geradas por código |
-| Banco de dados local | Go e SQLite |
+| Programa para Windows | Go |
+| Banco de dados local | SQLite |
 | Fila de espera para uso simultâneo | Go |
 
 ## Situação
